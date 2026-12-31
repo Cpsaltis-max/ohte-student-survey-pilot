@@ -595,27 +595,102 @@ Download aggregate multilevel results
 
 Download the detailed multilevel report
 
-05 · Response processes
+05 · Final comments across six countries
 
-## Illustrative student feedback
+## Student voices: a fresh thematic review
 
-Examples from the earlier qualitative review The complete six-country data contain 140 final-comment entries, including brief acknowledgements and punctuation. The examples below paraphrase earlier reviewed comments and illustrate questionnaire and teaching issues. They have not been refreshed through a systematic thematic review of all six countries; they should not be read as country prevalence estimates.
+Provisional qualitative coding All 140 non-empty final-comment entries in the 483 retained records were reviewed in their original languages using a common, multi-label framework. 51 contain substantive feedback. The remainder comprise 54 no-comment/punctuation entries, 21 generic positive responses, six acknowledgements/goodwill messages and eight other or unclear entries. Blank responses and “no comment” are not evidence of satisfaction.
 
-### Which teacher should I think about?
+Only the final open-comment question is analysed here. Separate difficulty-question comments and statue explanations are not pooled with it. Single words with unclear referents are not assigned to a teaching or survey complaint. Generic praise can coexist with substantive feedback: 24 entries express general positive survey feedback, including three also coded as substantive.
 
-A student in Spain described very different practices in consecutive years and was unsure which teacher the questions referred to. The next version needs an explicit reference period.
+| Country | Retained students | Final-comment entries | Substantive entries |
+| --- | --- | --- | --- |
+| Cyprus | 66 | 31 | 17 |
+| Georgia | 78 | 22 | 3 |
+| Ireland | 101 | 27 | 6 |
+| Luxembourg | 62 | 16 | 11 |
+| Spain | 105 | 35 | 12 |
+| Ukraine | 71 | 9 | 2 |
 
-### How often is “often”?
+### Recurring themes and differences in focus
 
-An Irish student wondered whether the label meant weekly or monthly. Students in Luxembourg and Cyprus also identified long sentences or difficult vocabulary.
+The clearest recurring material concerns teaching experiences, workload/assessment, history’s meaning and curricular scope. Survey comprehension and framing also matter. Themes overlap; each count refers to a comment explicitly expressing the theme. Zeros mean no explicit coded mention in this small voluntary corpus, not absence of a concern or value.
 
-### Studying for the exam
+| Theme | Total | Cyprus | Georgia | Ireland | Luxembourg | Spain | Ukraine |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Survey comprehension and burden | 8 | 3 | 0 | 0 | 5 | 0 | 0 |
+| Survey purpose, framing and response design | 7 | 2 | 0 | 2 | 0 | 2 | 1 |
+| Student voice and consultation | 3 | 1 | 0 | 0 | 0 | 2 | 0 |
+| Engagement, pedagogy and teacher experience | 18 | 3 | 0 | 3 | 5 | 7 | 0 |
+| Workload, assessment and reproduction | 10 | 5 | 0 | 0 | 0 | 5 | 0 |
+| Meaning, usefulness and the place of history | 10 | 6 | 0 | 2 | 1 | 1 | 0 |
+| Curriculum content and historical scope | 10 | 6 | 1 | 2 | 1 | 0 | 0 |
+| Sources, interpretation and room for judgement | 6 | 1 | 0 | 1 | 0 | 4 | 0 |
+| Textbook presentation, chronology and AI imagery | 3 | 0 | 3 | 0 | 0 | 0 | 0 |
+| Religious autonomy and school participation | 1 | 0 | 0 | 0 | 0 | 1 | 0 |
+| Explicit exclusionary or discriminatory positioning | 1 | 0 | 0 | 0 | 0 | 0 | 1 |
 
-Some students contrasted discussion, varied materials and excursions with studying to reproduce textbook or teacher accounts. Several called for visits and stronger links to current events.
+### Illustrative perspectives
 
-### Different ideas of relevance
+The examples below are researcher-facing assistant paraphrases, not verbatim quotations. They condense different comments without implying agreement among students. Original text and case-level coding are retained in the private research package; no respondent IDs or teacher names are published.
 
-Some asked for more local or national history. Others wanted more attention to Roma and Travellers, racism or persecution. One student interpreted some items as signalling a preferred political answer.
+Cyprus
+
+### Meaning, content and assessment
+
+Students make contrasting proposals: some want more current events, recent history and creative activities; some seek more Greek/Cypriot history; others question the usefulness or compulsory examination of history. These positions should not be collapsed into one attitude.
+
+Georgia
+
+### Textbook design and historical images
+
+Three substantive comments, all from School 3, discuss lengthy textbook passages. One also describes confusing chronology; two question AI-generated images. These are students’ reported concerns, not a verification of textbook contents.
+
+Ireland
+
+### History can matter even when lessons disappoint
+
+Comments request historical-site trips and Roma/Traveller history. One student values history for understanding present conflict and avoiding repetition while criticising boredom and textbook glorification. Another locates some questionnaire topics in Irish or CSPE rather than history.
+
+Luxembourg
+
+### Accessible language and contrasting teacher experiences
+
+Students ask for simpler French/vocabulary or less reading/writing. Teacher experiences range from boredom and dissatisfaction to strong appreciation. One asks for greater attention to racism and homophobic periods. A reported absence of site visits is not automatically a request for more trips.
+
+Spain
+
+### Dialogue, assessment and a clear reference period
+
+Students contrast teachers who use discussion and varied materials with lessons experienced as textbook-led or memorisation for exams. One is unsure which year’s teacher to rate. Other comments raise narrow assessment, response-space and perceived survey framing, and compulsory religious participation.
+
+Ukraine
+
+### Limited material and divergent unsolicited concerns
+
+Nine entries yield two substantive comments: one doubts that questionnaires/tests can repair educational shortcomings; one expresses explicit racist and anti-LGBT views. Neither represents a country-wide pattern. No final comments came from Ukraine School 3, so these responses cannot explain that school’s statue pattern.
+
+### What this adds to the quantitative findings
+
+Several students distinguish valuing history from enjoying its current teaching. Discussion, creative work, visits and opportunities to judge claims appear alongside dissatisfaction with reproduction and assessment. This offers possible interpretations of the meaning–teaching associations, but is not independent causal confirmation: the comments are self-selected and come from the same survey.
+
+Curriculum preferences are diverse: local/national heritage, present conflicts, minority histories and discrimination all appear. Requests for more local history should not automatically be coded as exclusionary. The explicitly discriminatory Ukrainian statement is recorded separately from curricular preferences and is not generalised to its country or school.
+
+Implications for questionnaire and resource review
+
+- Specify the teacher, school year and reference period being rated; clarify how to answer when topics are taught in other subjects.
+- Review vocabulary, reading/writing burden and response options through cognitive interviews; retain space for students to explain their answers.
+- Distinguish interest in history from classroom enjoyment, test pressure, perceived usefulness and opportunities to form a judgement.
+- Review textbook length, chronology and the clear labelling of historical source images versus modern reconstructions or AI-generated illustrations.
+- Ask about opportunities for dialogue, varied assessment and site visits without assuming that students have experienced them.
+
+Codebook, response status and limits
+
+This is a single assistant coding pass, not an independently validated thematic analysis. There is no inter-rater reliability estimate or native-speaker validation. Themes were assigned from explicit text; broad themes include different and sometimes opposing positions. Public examples are paraphrased to protect identities and avoid presenting translations as verbatim quotations.
+
+Comment provision varies substantially by country, and only 51 entries are substantive. No inferential country tests or rankings are reported. The Georgian textbook pattern is concentrated in one school; the Ukrainian material is particularly sparse. Country coverage does not establish representativeness, competence, or the absence of concerns among non-commenters. Blanks, punctuation and bare “no” answers remain distinct from praise.
+
+Download aggregate final-comment themes and coverage
 
 06 · Revision priorities
 
@@ -636,15 +711,16 @@ Current analysis: six countries, 503 submitted records, 483 retained students an
 | Resource | Download | Coverage |
 | --- | --- | --- |
 | Full six-country report | Download the current complete-data report | All current platform sections; qualitative review status stated explicitly. |
-| All current aggregate results | Download the combined current results | Core results plus country/demographic/regression, statue coding and multilevel analyses. |
+| All current aggregate results | Download the combined current results | Core results plus country/demographic/regression, statue coding, final-comment themes and multilevel analyses. |
 | Core survey results | Download core six-country results | N=483: fieldwork, scales/items, correlations, PCA, mediation, clusters and statue choices. |
 | Country, demographic and regression comparisons | Download comparisons and regressions | Six countries; regression complete-case N=396. |
 | Statue justification comparisons | Download statue justification results | 483 records reviewed; 407 substantive explanations; provisional coding. |
+| Final-comment thematic analysis | Download final-comment themes | 140 entries reviewed; 51 substantive comments; six-country provisional coding. |
 | Multilevel and school fixed-effects comparison | Download multilevel results | N=396 in 18 schools; country adjustment, school-bootstrap intervals and sensitivity checks. |
 
 ### Qualitative coverage
 
-Statue explanations across all six countries, including new Ukraine and revised Georgia material, received a harmonised provisional coding pass. Independent coding, inter-rater reliability and native-speaker validation remain pending. Final-comment examples in Student voices are retained illustrations from the earlier qualitative review; they are not a refreshed six-country thematic analysis. The total of 140 final-comment entries is recalculated from the complete data.
+Statue explanations across all six countries, including new Ukraine and revised Georgia material, received a harmonised provisional coding pass. Independent coding, inter-rater reliability and native-speaker validation remain pending. Final comments have now also received a fresh six-country provisional thematic review: 140 entries, including 51 substantive comments. The Student voices section reports coverage, multi-label themes and new paraphrased examples. Independent/native-speaker validation remains pending.
 
 ### Methodological references
 
